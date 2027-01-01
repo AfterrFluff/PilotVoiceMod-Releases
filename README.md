@@ -2,11 +2,21 @@
 
 A local radio effect for flight simulation and roleplay on Windows.
 
-**[Download v1.0.2 for Windows x64](https://raw.githubusercontent.com/AfterrFluff/PilotVoiceMod-Releases/main/PilotVoiceMod-1.0.2-win-x64.zip)**
+**[Download v1.0.3 for Windows x64](https://github.com/AfterrFluff/PilotVoiceMod-Releases/releases/download/v1.0.3/PilotVoiceMod-1.0.3-win-x64.zip)** · [Release notes](https://github.com/AfterrFluff/PilotVoiceMod-Releases/releases/latest)
 
 Extract the ZIP and run **PilotVoiceMod-Setup.exe** on Windows 11 or Windows 10 22H2 with .NET Framework 4.8. Choose a writable local folder. Setup can update, repair or move the app. Windows may show an unknown publisher because the installer lacks an Authenticode certificate.
 
-Already installed? Select **Check for updates → Update and restart**. The app also checks GitHub on launch and asks before applying signed updates. Version 2.0.0 shows the internal 2.x build number. The title shows the public version after restarting.
+Already installed? Select **Check for updates** and then **Update and restart**. If an older copy cannot find this update, run the installer above and select your existing folder. Version 1.0.3 and later check GitHub Releases on launch and ask before applying a signed update.
+
+On the release page, download the Windows x64 ZIP. The app uses the other two files for updates.
+
+## Choose a radio sound
+
+Use **Pilot** for flight deck calls or **Tower** for a fuller controller voice with crisp consonants, light static and a short squelch tail. **Distant** adds stronger fading. **Classic** brings back the 1.0.2 Pilot sound.
+
+In standby, choose **Record** and read a short clearance. Play it back with **Original** or **Radio**. Adjust **Receiver hiss** under **Radio effects** to change the static. The **Headset** tab lets you adjust tone, sibilance, gain recovery and cabin airflow.
+
+**Save preset** stores one custom mix. Select **Saved** to recall it. Updates keep your custom settings and push-to-talk shortcut.
 
 ## Connect to Discord
 
@@ -20,4 +30,4 @@ Use **Set shortcut** for push-to-talk. **Release delay** keeps the mic open afte
 
 ZIP SHA-256
 
-`AD3B2FFE7F85668BD57A29683778F4952EF25CA7265D6F175C33DA5A14D5AC48`
+`38A334EDFA01668540C671BF27650C76969F2373D95CA8CE0202BD0368AC2C1A`
